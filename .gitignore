@@ -1,0 +1,7 @@
+.venv/
+.env
+__pycache__/
+data/raw_docs/*.pdf
+data/raw_docs/*.xlsx
+data/raw_docs/*.xlsm
+qdrant_storage/
